@@ -13,7 +13,9 @@ public class TodoItemDto {
     private Long id;
 
     @NotBlank(message = "Name value cannot be blank.")
-    private String name;
+    private String payeeName;
+
+
 
     private boolean complete;
 
